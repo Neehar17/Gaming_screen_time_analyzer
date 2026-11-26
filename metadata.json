@@ -1,0 +1,8 @@
+{
+  "name": "Gaming Habit & Screen-Time Analyzer",
+  "description": "An AI-powered web application for digital habit, screen-time, and behavioral risk analysis with predictive modeling, personalized insights, and habit simulation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

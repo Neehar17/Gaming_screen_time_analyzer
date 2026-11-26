@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% block title %}Home - Gaming Habit & Screen-Time Analyzer{% endblock %}
+
+{% block content %}
+<div style="text-align: center; max-width: 860px; margin: 3rem auto;">
+  <h1 style="font-size: 2.75rem; font-weight: 800; line-height: 1.2; margin-bottom: 1rem; background: linear-gradient(135deg, #f8fafc, #94a3b8); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">
+    Gaming Habit & Screen-Time Analyzer
+  </h1>
+  <p style="font-size: 1.25rem; color: var(--accent-cyan); font-weight: 600; margin-bottom: 1.5rem;">
+    Understand your digital habits. Improve your balance.
+  </p>
+  <p style="font-size: 1.05rem; color: var(--text-secondary); line-height: 1.7; margin-bottom: 2.5rem; max-width: 720px; margin-left: auto; margin-right: auto;">
+    An AI-powered platform that analyzes gaming, screen time, sleep, study, and lifestyle patterns to provide a personalized digital habit assessment.
+  </p>
+
+  <div style="display: flex; gap: 1rem; justify-content: center; margin-bottom: 3.5rem;">
+    <a href="/analyze" class="btn-primary" style="padding: 0.75rem 1.75rem; font-size: 1rem;">Analyze My Habits</a>
+    <a href="/about" class="btn-secondary" style="padding: 0.75rem 1.75rem; font-size: 1rem;">How It Works</a>
+  </div>
+
+  <div class="dashboard-grid" style="text-align: left; margin-top: 2rem;">
+    <div class="app-card">
+      <div class="card-kicker">Multi-Factor Assessment</div>
+      <h3 style="font-size: 1.1rem; margin-bottom: 0.5rem;">Beyond Play Duration</h3>
+      <p style="color: var(--text-muted); font-size: 0.875rem;">Examines loss of control, study interference, bedtime screen exposure, and stress levels.</p>
+    </div>
+    <div class="app-card">
+      <div class="card-kicker">Machine Learning</div>
+      <h3 style="font-size: 1.1rem; margin-bottom: 0.5rem;">Random Forest Model</h3>
+      <p style="color: var(--text-muted); font-size: 0.875rem;">Trained on 1,200 behavioral profiles, evaluated alongside Logistic Regression and Decision Trees.</p>
+    </div>
+    <div class="app-card">
+      <div class="card-kicker">Interactive What-If</div>
+      <h3 style="font-size: 1.1rem; margin-bottom: 0.5rem;">Habit Simulator</h3>
+      <p style="color: var(--text-muted); font-size: 0.875rem;">Test how reducing gaming or increasing sleep quantitatively shifts your digital habit score.</p>
+    </div>
+  </div>
+</div>
+{% endblock %}

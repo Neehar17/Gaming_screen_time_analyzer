@@ -1,0 +1,75 @@
+{% extends "base.html" %}
+{% block title %}Results - Gaming Habit & Screen-Time Analyzer{% endblock %}
+
+{% block content %}
+<div style="max-width: 900px; margin: 0 auto;">
+  <div style="margin-bottom: 2rem; text-align: center;">
+    <h1 style="font-size: 2.25rem; font-weight: 800; margin-bottom: 0.5rem;">Your Digital Habit Analysis</h1>
+    <p style="color: var(--text-secondary); font-size: 1rem;">Machine Learning Behavioral Risk Evaluation & Personalized Insights</p>
+  </div>
+
+  <!-- Main Overall Card -->
+  <div class="app-card" style="text-align: center; padding: 2.5rem; margin-bottom: 2rem;">
+    <div class="card-kicker">Overall Digital Habit Score</div>
+    <div style="font-size: 4rem; font-weight: 800; color: var(--accent-cyan); font-family: var(--font-mono); line-height: 1.1; margin: 0.5rem 0;">
+      <span id="res_score">72</span><span style="font-size: 2rem; color: var(--text-muted);">/100</span>
+    </div>
+    <div style="font-size: 1.25rem; font-weight: 700; margin-bottom: 0.5rem;">
+      Predicted Risk: <span id="res_level" class="badge-high">HIGH RISK</span>
+    </div>
+    <p style="color: var(--text-muted); font-size: 0.875rem;">
+      Model Prediction Confidence: <strong id="res_conf">84%</strong> (Statistical model probability, not certainty)
+    </p>
+  </div>
+
+  <!-- Four Sub-Scores Grid -->
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-bottom: 2rem;">
+    <div class="app-card">
+      <div class="card-kicker">1. Gaming Habit Risk</div>
+      <div class="stat-value" id="sub_gaming">78%</div>
+      <p style="color: var(--text-muted); font-size: 0.8rem; margin-top: 0.5rem;">Play duration & control indicators</p>
+    </div>
+    <div class="app-card">
+      <div class="card-kicker">2. Screen-Time Risk</div>
+      <div class="stat-value" id="sub_screen">69%</div>
+      <p style="color: var(--text-muted); font-size: 0.8rem; margin-top: 0.5rem;">Total daily device exposure</p>
+    </div>
+    <div class="app-card">
+      <div class="card-kicker">3. Sleep Impact</div>
+      <div class="stat-value" id="sub_sleep">61%</div>
+      <p style="color: var(--text-muted); font-size: 0.8rem; margin-top: 0.5rem;">Bedtime device use & sleep debt</p>
+    </div>
+    <div class="app-card">
+      <div class="card-kicker">4. Study Impact</div>
+      <div class="stat-value" id="sub_study">54%</div>
+      <p style="color: var(--text-muted); font-size: 0.8rem; margin-top: 0.5rem;">Academic / work interference</p>
+    </div>
+  </div>
+
+  <!-- Personalized Insights -->
+  <div class="app-card" style="margin-bottom: 2rem;">
+    <h3 style="font-size: 1.25rem; font-weight: 700; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem;">
+      <span>💡</span> Personalized Behavioral Insights & Recommendations
+    </h3>
+    <ul id="recommendationsList" style="list-style-type: none; display: flex; flex-direction: column; gap: 0.75rem;">
+      <li style="padding: 0.75rem 1rem; background: var(--bg-secondary); border-radius: 0.5rem; border-left: 3px solid var(--accent-blue);">
+        Your gaming duration is relatively high. Consider setting an intentional gaming window and taking a 10-minute break every 50 minutes.
+      </li>
+      <li style="padding: 0.75rem 1rem; background: var(--bg-secondary); border-radius: 0.5rem; border-left: 3px solid var(--accent-cyan);">
+        Using screens and gaming in bed can disrupt sleep hygiene. Try establishing a 45-minute screen-free wind-down routine.
+      </li>
+      <li style="padding: 0.75rem 1rem; background: var(--bg-secondary); border-radius: 0.5rem; border-left: 3px solid var(--accent-purple);">
+        Gaming appears to compete with academic responsibilities. Prioritize core work before launching gaming as a structured leisure reward.
+      </li>
+    </ul>
+    <p style="margin-top: 1rem; font-size: 0.8rem; color: var(--text-muted);">
+      * Disclaimer: Educational recommendations for lifestyle self-reflection. Not medical advice.
+    </p>
+  </div>
+
+  <div style="display: flex; gap: 1rem; justify-content: center;">
+    <a href="/analyze" class="btn-secondary">New Assessment</a>
+    <a href="/dashboard" class="btn-primary">View Dashboard Trends</a>
+  </div>
+</div>
+{% endblock %}

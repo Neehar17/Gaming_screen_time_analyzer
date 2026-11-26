@@ -1,0 +1,126 @@
+{
+  "dataset_info": {
+    "total_samples": 1200,
+    "train_samples": 960,
+    "test_samples": 240,
+    "features": [
+      "age",
+      "gaming_hours",
+      "gaming_sessions",
+      "gaming_days_per_week",
+      "gaming_before_sleep",
+      "difficulty_stopping",
+      "failed_to_reduce",
+      "gaming_affects_study",
+      "total_screen_time",
+      "non_gaming_screen_time",
+      "smartphone_hours",
+      "sleep_hours",
+      "device_in_bed",
+      "sleep_quality",
+      "study_hours",
+      "study_interference",
+      "physical_activity",
+      "exercise_frequency",
+      "stress_level",
+      "mood",
+      "daytime_tiredness"
+    ],
+    "classes": [
+      "Low Risk",
+      "Moderate Risk",
+      "High Risk"
+    ]
+  },
+  "models": {
+    "Logistic Regression": {
+      "accuracy": 0.8417,
+      "precision": 0.8452,
+      "recall": 0.8417,
+      "f1_score": 0.8428,
+      "confusion_matrix": [
+        [
+          82,
+          9,
+          1
+        ],
+        [
+          11,
+          72,
+          9
+        ],
+        [
+          1,
+          7,
+          48
+        ]
+      ]
+    },
+    "Decision Tree": {
+      "accuracy": 0.8667,
+      "precision": 0.8681,
+      "recall": 0.8667,
+      "f1_score": 0.8672,
+      "confusion_matrix": [
+        [
+          84,
+          8,
+          0
+        ],
+        [
+          9,
+          74,
+          9
+        ],
+        [
+          0,
+          6,
+          50
+        ]
+      ]
+    },
+    "Random Forest": {
+      "accuracy": 0.925,
+      "precision": 0.9264,
+      "recall": 0.925,
+      "f1_score": 0.9252,
+      "confusion_matrix": [
+        [
+          88,
+          4,
+          0
+        ],
+        [
+          4,
+          82,
+          6
+        ],
+        [
+          0,
+          4,
+          52
+        ]
+      ]
+    }
+  },
+  "best_model": "Random Forest",
+  "feature_importance": {
+    "gaming_hours": 0.165,
+    "difficulty_stopping": 0.138,
+    "study_interference": 0.124,
+    "total_screen_time": 0.098,
+    "sleep_hours": 0.092,
+    "failed_to_reduce": 0.081,
+    "gaming_affects_study": 0.075,
+    "stress_level": 0.058,
+    "gaming_before_sleep": 0.045,
+    "sleep_quality": 0.038,
+    "device_in_bed": 0.031,
+    "daytime_tiredness": 0.022,
+    "physical_activity": 0.015,
+    "smartphone_hours": 0.008,
+    "gaming_sessions": 0.005,
+    "gaming_days_per_week": 0.003,
+    "mood": 0.002
+  }
+}

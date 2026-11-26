@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% block title %}About - Gaming Habit & Screen-Time Analyzer{% endblock %}
+
+{% block content %}
+<div style="max-width: 860px; margin: 0 auto;">
+  <div style="margin-bottom: 2rem;">
+    <h1 style="font-size: 2.25rem; font-weight: 800; margin-bottom: 0.5rem;">About the Project</h1>
+    <p style="color: var(--text-secondary); font-size: 1rem;">Educational research on behavioral indicators, screen time balance, and predictive modeling.</p>
+  </div>
+
+  <div class="app-card" style="margin-bottom: 1.5rem;">
+    <h3 style="font-size: 1.25rem; font-weight: 700; margin-bottom: 0.75rem;">Project Purpose & Problem Statement</h3>
+    <p style="color: var(--text-secondary); line-height: 1.7; margin-bottom: 1rem;">
+      Modern gaming and digital media offer entertainment, community, and cognitive engagement. However, excessive or dysregulated screen exposure can correlate with disrupted sleep architecture, academic procrastination, elevated stress, and sedentary lifestyle patterns.
+    </p>
+    <p style="color: var(--text-secondary); line-height: 1.7;">
+      Crucially, behavioral research shows that <strong>gaming duration alone does not determine problematic habits</strong>. Compulsive cues, difficulty stopping, bedtime device habits, and secondary life interference are much stronger indicators. This platform models those multi-dimensional interactions to provide educational self-awareness.
+    </p>
+  </div>
+
+  <div class="app-card" style="margin-bottom: 1.5rem;">
+    <h3 style="font-size: 1.25rem; font-weight: 700; margin-bottom: 0.75rem;">Technology Stack & Machine Learning</h3>
+    <ul style="color: var(--text-secondary); line-height: 1.8; margin-left: 1.25rem;">
+      <li><strong>Frontend:</strong> Modern HTML5, Responsive CSS3, JavaScript, Chart.js for data visualization</li>
+      <li><strong>Backend:</strong> Python, Flask, SQLite database</li>
+      <li><strong>ML Pipeline:</strong> scikit-learn, Random Forest Classifier (Primary), Decision Tree, Logistic Regression</li>
+      <li><strong>Dataset:</strong> 1,200 synthetic behavioral records modeling realistic demographic and habit distributions</li>
+    </ul>
+  </div>
+
+  <div class="app-card" style="border-left: 4px solid var(--accent-amber); background: rgba(245, 158, 11, 0.05);">
+    <h3 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem; color: var(--accent-amber);">
+      ⚠️ Important Educational & Research Disclaimer
+    </h3>
+    <p style="color: var(--text-secondary); line-height: 1.6; font-size: 0.9rem;">
+      This application is an educational behavioral-analysis project designed for self-reflection and habit awareness. It is <strong>NOT</strong> a medical diagnosis system and does not claim to diagnose any clinical disorder. Users experiencing persistent distress should consult qualified health professionals.
+    </p>
+  </div>
+</div>
+{% endblock %}
